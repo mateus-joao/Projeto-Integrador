@@ -1,0 +1,32 @@
+# Ambiente virtual
+
+venv/
+.env
+
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Django
+
+db.sqlite3
+media/
+
+# Node
+
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# VSCode
+
+.vscode/
+
+# Sistema
+
+.DS_Store
+Thumbs.db

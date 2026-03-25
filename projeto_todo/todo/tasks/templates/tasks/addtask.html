@@ -1,0 +1,21 @@
+<style>
+
+.form-control{
+    height: 90vh;
+}
+</style>
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}Adicione um plano de disciplina{% endblock %}
+
+{% block content %}
+<div class="offset-1 col-10 list-div">
+    <h1>Adicione um novo plano de disciplina:</h1>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form|crispy }}
+        <input type="submit" class="btn btn-success" value="Criar plano de diciplina">
+    </form>
+</div>
+{% endblock %}
