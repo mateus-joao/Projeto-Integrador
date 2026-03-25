@@ -1,4 +1,4 @@
-# Projeto Todo (Django)
+# Projeto (Django)
 
 Este projeto foi desenvolvido utilizando **Django** e **Bootstrap**.
 
